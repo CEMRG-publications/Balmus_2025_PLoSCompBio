@@ -266,7 +266,7 @@ def main(args):
     print(end_file_name)
     
     input_path  = os.path.join(main_path, 'Step_MCMC_act_w_volume')
-    output_path = input_path.replace('Step_MCMC_act_w_volume', 'Step_09_v6.19_o') 
+    output_path = input_path.replace('Step_MCMC_act_w_volume', 'Step_F_act_w_volume') 
     input_path0 = input_path.replace('Step_MCMC_act_w_volume', 'Act_data_01') 
     
     for pat in patients:
